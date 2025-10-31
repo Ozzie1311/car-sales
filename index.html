@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Car Sales</title>
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>Avaliable cars</h1>
+        <p>There are 15 cars that match your criteria</p>
+      </header>
+
+      <div class="icons">
+        <div class="search-content">
+          <input type="text" placeholder="search..." />
+          <span class="search-icon"></span>
+        </div>
+        <img src="./assets/menu.svg" alt="Icon of three dots" />
+      </div>
+
+      <section class="content">
+        <ul>
+          <li>
+            <h2>2017 Toyota Highlander V4</h2>
+            <p>1944 Scrimba Ln Youngstown, OH 44481</p>
+            <div class="price">
+              <span>$17,400</span>
+              <img src="./assets/save.svg" alt="Image of a heart empty" />
+            </div>
+          </li>
+          <li>
+            <h2>2012 Toyota Tundra 4x4</h2>
+            <p>301 Fantasy Dr Beverly Hills, CA 90210</p>
+            <div class="price">
+              <span>$23,900</span>
+              <img src="./assets/save.svg" alt="Image of a heart empty" />
+            </div>
+          </li>
+          <li>
+            <h2>2004 Dodge Ram 4x4</h2>
+            <p>9104 Falsety Ave AnonyVille, FL 40440</p>
+            <div class="price">
+              <span>$7,988</span>
+              <img src="./assets/save.svg" alt="Image of a heart empty" />
+            </div>
+          </li>
+        </ul>
+        <div class="dropdown">
+          <div class="dropdown-item">
+            <input type="checkbox" name="new" id="new" />
+            <label for="new">New cars</label>
+          </div>
+
+          <div class="dropdown-item">
+            <input type="checkbox" name="new" id="used" />
+            <label for="used">Used cars</label>
+          </div>
+
+          <div class="dropdown-item">
+            <input type="checkbox" name="new" id="dealer" />
+            <label for="dealer">Dealership</label>
+          </div>
+
+          <div class="dropdown-item">
+            <input type="checkbox" name="new" id="user" />
+            <label for="user">For sale by owner</label>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
